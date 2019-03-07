@@ -70,19 +70,19 @@ This code is the same as the last besides the numbers in PWMA and PWMB. This jus
 
 <img width="324" alt="screen shot 2019-02-27 at 3 27 08 pm" src="https://user-images.githubusercontent.com/46762563/53926217-a4536180-4050-11e9-92e9-041c4154a9d9.png">
 
-This code is the same as the last besides the numbers in PWMA and PWMB. The robot covered our target distance in 5.5 seconds this time. Even faster than the medium speed. 
+This code is the same as the last besides the numbers in PWMA and PWMB. The robot covered our target distance in 5.5 seconds this time. Even faster than the medium speed. We also have the numbers at different values because our robot liked to drift one way, we compensated for this by increasing the one wheel speed to make it go straight. 
 
 <img width="332" alt="screen shot 2019-02-27 at 3 29 47 pm" src="https://user-images.githubusercontent.com/46762563/53926236-b59c6e00-4050-11e9-8d6c-97d33cfa73f2.png">
 
-Talkabout codes
+This code makes the robot go straight for 2.5 seconds, then turn for 1.5 seconds and repeat. This will make the robot go in a square.
 
 <img width="336" alt="screen shot 2019-02-27 at 3 52 40 pm" src="https://user-images.githubusercontent.com/46762563/53926306-001dea80-4051-11e9-8216-2e2e4778c4e5.png">
 
-Talkabout codes
+This code had the robot go a medium speed straight for 10 feet then backwards for 10 feet. We do this by changing the code for the tire direction for the backwards direction.
 
 <img width="394" alt="screen shot 2019-02-27 at 3 56 00 pm" src="https://user-images.githubusercontent.com/46762563/53926331-1166f700-4051-11e9-8711-3999ba078074.png">
 
-Talkabout codes
+This final code had the robot run straight at a normal speed, once the light sensor reached below our threshold, i.e. reach the black tape, the robot would stop moving. We have extra code in here printing "O" and "X" values but that is extra information that isn't needed.
 
 <img width="400" alt="screen shot 2019-02-27 at 4 14 20 pm" src="https://user-images.githubusercontent.com/46762563/53926354-25125d80-4051-11e9-8cb8-ee94fb08d223.png">
 
