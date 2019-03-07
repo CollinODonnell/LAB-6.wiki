@@ -4,15 +4,6 @@ By: Katelyn Rice, Chrissy Witt and Collin O'Donnell
 
 **Summary:** The purpose of this lab was to experimentally become more familiar with coding in arduino as well as problem solving while using the robots previously built to execute simple arduino codes. Throughout this lab, sample codes that were either given in the lab manual or found on arduinos website, were combined with newly introduced topics in order to have the robot follow commands specifically regarding performing line sensing tasks.  This lab required us to follow a set of given tasks comprised of simple steps that led up to a larger combined task, which will be carried over for use in the next lab. In summary, this lab was constructed in order to allow us to become familiarized with the capabilities of arduino in a real life aspect. 
 
-Which part u need me to do??
-Havent done any but summary
-Ok
-I was gonna do materials and procedure
-Ok
-I have all the pictures of the arduino codes on my computer, so u want me to send them to u or gimme access to the github page
- 
-Just use your github and we can post your link
-okie
 **Materials** 
 
 Robot
@@ -39,12 +30,15 @@ Same as Materials
 **Test Procedures** 
 
 Step 1.)Use the multimeter to measure the output of the light sensors while being subjected to ambient light
-Step 2.) Repeat meaurisng the output of the light sensors when subjected to flashlight as well as being covered
+Step 2.) Repeat measuring the output of the light sensors when subjected to flashlight as well as being covered
 Step 3.) Repeat measuring the light sensor output using a multimeter while the robot is over top of the electrical black tape on the ground as well as the white tiles. Record the values
 Step 4.) Create a program that reads the two previously mentioned sensor valued and displays them in separate columns on a serial monitor
 Step 5.) Assign the code to read the value as an “X” when over the tape and an “O” when over the tile
 Step 6.) Use Arduino codes to program the robot to move forward at three different speeds
-Step 7.0
+Step 7.)Use Arduino codes to program the robot to go forward 10 feet, document the time taken
+Step 8.) Use Arduino code to program the robot to travel 10 feet forward then 10 feet back
+Step 9.) Finally, use Arduino codes to program the robot to drive straight for 5 feet and then stop when it senses the black electrical tape
+
 
 
 **Test Results**
