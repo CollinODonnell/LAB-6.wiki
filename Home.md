@@ -53,15 +53,25 @@ No data collected, functionality. Arduino codes approved by Robby in person.
 
 
 **Lab Questions**
+
 Talkabout codes
+
 <img width="450" alt="screen shot 2019-02-27 at 2 48 17 pm" src="https://user-images.githubusercontent.com/46762563/53926118-4de62300-4050-11e9-89ab-98bfdc622a8f.png">
+
 Talkabout codes
+
 <img width="401" alt="screen shot 2019-02-27 at 3 07 20 pm" src="https://user-images.githubusercontent.com/46762563/53926148-63f3e380-4050-11e9-9209-b190124400e9.png">
+
 Talkabout codes
+
 <img width="327" alt="screen shot 2019-02-27 at 3 25 48 pm" src="https://user-images.githubusercontent.com/46762563/53926169-75d58680-4050-11e9-9ffe-bf0e521415fa.png">
+
 Talkabout codes
+
 <img width="324" alt="screen shot 2019-02-27 at 3 27 08 pm" src="https://user-images.githubusercontent.com/46762563/53926217-a4536180-4050-11e9-92e9-041c4154a9d9.png">
+
 Talkabout codes
+
 <img width="332" alt="screen shot 2019-02-27 at 3 29 47 pm" src="https://user-images.githubusercontent.com/46762563/53926236-b59c6e00-4050-11e9-8d6c-97d33cfa73f2.png">
 
 **Discussion**
