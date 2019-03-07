@@ -30,13 +30,21 @@ Same as Materials
 **Test Procedures** 
 
 Step 1.)Use the multimeter to measure the output of the light sensors while being subjected to ambient light
+
 Step 2.) Repeat measuring the output of the light sensors when subjected to flashlight as well as being covered
+
 Step 3.) Repeat measuring the light sensor output using a multimeter while the robot is over top of the electrical black tape on the ground as well as the white tiles. Record the values
+
 Step 4.) Create a program that reads the two previously mentioned sensor valued and displays them in separate columns on a serial monitor
+
 Step 5.) Assign the code to read the value as an “X” when over the tape and an “O” when over the tile
+
 Step 6.) Use Arduino codes to program the robot to move forward at three different speeds
+
 Step 7.)Use Arduino codes to program the robot to go forward 10 feet, document the time taken
+
 Step 8.) Use Arduino code to program the robot to travel 10 feet forward then 10 feet back
+
 Step 9.) Finally, use Arduino codes to program the robot to drive straight for 5 feet and then stop when it senses the black electrical tape
 
 
