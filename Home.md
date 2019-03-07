@@ -62,6 +62,8 @@ No data collected, functionality. Arduino codes approved by Robby in person.
 
 <img width="324" alt="screen shot 2019-02-27 at 3 27 08 pm" src="https://user-images.githubusercontent.com/46762563/53926217-a4536180-4050-11e9-92e9-041c4154a9d9.png">
 
+<img width="332" alt="screen shot 2019-02-27 at 3 29 47 pm" src="https://user-images.githubusercontent.com/46762563/53926236-b59c6e00-4050-11e9-8d6c-97d33cfa73f2.png">
+
 **Discussion**
 During this lab, we gained a lot of experience with learning the differences between online circuit simulators and physically building the circuits. We obtained lots of data that was very close to the simulation data, however, we also gathered data that was deviated excessively. We determined these differences to be due to errors in the materials, as well as errors while measuring and/or building the circuits. Once we problem solved a couple times, we managed to get data closer to our simulated values. We also learned new valuable skills regarding how to use potentiometers and where to place them in circuits so that they are effective. 
 
