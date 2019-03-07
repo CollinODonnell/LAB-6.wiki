@@ -54,11 +54,11 @@ No data collected, functionality. Arduino codes approved by Robby in person.
 
 **Lab Questions**
 
-Talkabout codes
+This first code was the beginning stage and making sure we got a reading for each sensor. We need to convert the sensors onto a 5V interval, that is why we do 5.0/1024.0.
 
 <img width="450" alt="screen shot 2019-02-27 at 2 48 17 pm" src="https://user-images.githubusercontent.com/46762563/53926118-4de62300-4050-11e9-89ab-98bfdc622a8f.png">
 
-Talkabout codes
+The 2nd code is still reading like the first code, but this time printing an "O" or "X" depending on if the sensor reading is above or below our threshold. Which is based on whether the robot is over the tape or the tile. 
 
 <img width="401" alt="screen shot 2019-02-27 at 3 07 20 pm" src="https://user-images.githubusercontent.com/46762563/53926148-63f3e380-4050-11e9-9209-b190124400e9.png">
 
