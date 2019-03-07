@@ -62,15 +62,15 @@ The 2nd code is still reading like the first code, but this time printing an "O"
 
 <img width="401" alt="screen shot 2019-02-27 at 3 07 20 pm" src="https://user-images.githubusercontent.com/46762563/53926148-63f3e380-4050-11e9-9209-b190124400e9.png">
 
-Talkabout codes
+This code is having our robot move at a very low speed, where it took us 31.6 seconds to reach our distance mark. We had to figure out which marks had to be HIGH and LOW based on how our robot functioned, once we figured that out, our wheels spun the right way.
 
 <img width="327" alt="screen shot 2019-02-27 at 3 25 48 pm" src="https://user-images.githubusercontent.com/46762563/53926169-75d58680-4050-11e9-9ffe-bf0e521415fa.png">
 
-Talkabout codes
+This code is the same as the last besides the numbers in PWMA and PWMB. This just makes the wheels turn faster, i.e. make the robot quicker. The robot covered our target distance in 12.5 seconds this time. Much faster than the slow speed. 
 
 <img width="324" alt="screen shot 2019-02-27 at 3 27 08 pm" src="https://user-images.githubusercontent.com/46762563/53926217-a4536180-4050-11e9-92e9-041c4154a9d9.png">
 
-Talkabout codes
+This code is the same as the last besides the numbers in PWMA and PWMB. The robot covered our target distance in 5.5 seconds this time. Even faster than the medium speed. 
 
 <img width="332" alt="screen shot 2019-02-27 at 3 29 47 pm" src="https://user-images.githubusercontent.com/46762563/53926236-b59c6e00-4050-11e9-8d6c-97d33cfa73f2.png">
 
