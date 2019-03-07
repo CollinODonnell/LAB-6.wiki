@@ -74,9 +74,17 @@ Talkabout codes
 
 <img width="332" alt="screen shot 2019-02-27 at 3 29 47 pm" src="https://user-images.githubusercontent.com/46762563/53926236-b59c6e00-4050-11e9-8d6c-97d33cfa73f2.png">
 
+Talkabout codes
+
 <img width="336" alt="screen shot 2019-02-27 at 3 52 40 pm" src="https://user-images.githubusercontent.com/46762563/53926306-001dea80-4051-11e9-8216-2e2e4778c4e5.png">
 
+Talkabout codes
+
 <img width="394" alt="screen shot 2019-02-27 at 3 56 00 pm" src="https://user-images.githubusercontent.com/46762563/53926331-1166f700-4051-11e9-8711-3999ba078074.png">
+
+Talkabout codes
+
+<img width="400" alt="screen shot 2019-02-27 at 4 14 20 pm" src="https://user-images.githubusercontent.com/46762563/53926354-25125d80-4051-11e9-8cb8-ee94fb08d223.png">
 
 **Discussion**
 During this lab, we gained a lot of experience with learning the differences between online circuit simulators and physically building the circuits. We obtained lots of data that was very close to the simulation data, however, we also gathered data that was deviated excessively. We determined these differences to be due to errors in the materials, as well as errors while measuring and/or building the circuits. Once we problem solved a couple times, we managed to get data closer to our simulated values. We also learned new valuable skills regarding how to use potentiometers and where to place them in circuits so that they are effective. 
